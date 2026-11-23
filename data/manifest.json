@@ -1,27 +1,27 @@
 {
   "v": 1,
-  "tag": "data-2026-11-16-7a9ea41c",
-  "generatedAt": "2026-11-16",
+  "tag": "data-2026-11-23-78fe3229",
+  "generatedAt": "2026-11-23",
   "counts": {
-    "core": 2307,
-    "rest": 7707,
-    "catalog": 23603
+    "core": 2304,
+    "rest": 7873,
+    "catalog": 23888
   },
   "files": [
     {
       "name": "stations-core.json",
-      "bytes": 909037,
-      "sha256": "4642c4d1cd2123eb062b005cebe5b2f72ddebf0c3206bce32cc7c73befe5002f"
+      "bytes": 904590,
+      "sha256": "201d6038f92c7ecb4b9c7ed85876b4b4b25c7adc8224c8f00227e5f75abdcb7a"
     },
     {
       "name": "stations-rest.json",
-      "bytes": 2926525,
-      "sha256": "64bea02ecfab410c02eb12c01972240ea45f03022217a7410b47b094d924b798"
+      "bytes": 2988857,
+      "sha256": "bbf2a797cbecc0d5267e0542e6b1959046f82dbe260ac88b257a0134e15fa060"
     },
     {
       "name": "stations-catalog.json",
-      "bytes": 3959409,
-      "sha256": "83bcedaa920599f090b3d183671c413322fd467f4000242bd6f4416fe4624e65"
+      "bytes": 4015781,
+      "sha256": "88a49ecfca9de1f93c75fe17f97e5d6a693860ebc9ea284110aefd8800151d57"
     }
   ]
 }
